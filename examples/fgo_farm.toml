@@ -1,0 +1,46 @@
+# muplay 設定例 — FGO 周回 + 火力プレビュー
+# すべて省略可能。省略すれば「MuMu 自動検出 + 火力プレビュー ON（初回のみ）」になる。
+
+[device]
+# MuMuPlayer の adb ポートは 16384 + 32 * index（例: index 8 → 16640）。
+# 省略すると MuMuManager.exe info -v all から自動検出する。
+serial = "127.0.0.1:16448"
+# adb 実行ファイルも省略可（PATH → MuMu 同梱 adb.exe の順に探す）。
+connect_timeout = 30
+adb_timeout = 20
+
+[loop]
+stop_on_fail = true
+
+# 設定が面倒ならこれ 1 行を false にするだけで出力しなくなる
+[damage_preview]
+enabled = true
+first_run_only = true
+marker = ".muplay/preview-done.json"
+# FGOCalc への入力状態を JSON で固定することもできる（無い場合は下の [formation] を使う）
+# state_file = "formation.json"
+
+[formation]
+slots = ["マーリン", "光のコヤンスカヤ", "U-オルガマリー"]
+atk_slot = 2            # 0 = 左枠, 2 = 右枠
+craft = 1               # 魔術礼装 ID（1 = 魔術礼装・カルデア）
+# スキル Lv / 使用済み（3枠 × 3スキル）
+skill_levels = [[10, 10, 10], [10, 10, 10], [10, 10, 10]]
+skills_used = [[false, false, false], [false, false, false], [false, false, false]]
+
+# 初回実行時に「編成 × 各敵」で予想最低火力を出す敵の一覧。
+# cls はクラス ID、attr は 0=人 1=天 2=地 3=星 4=獣。aff は "auto" か数値（1.0 / 1.5 / 2.0）。
+[[enemies]]
+name = "地属性 サーヴァント（職 3）"
+cls = 3
+attr = 2
+hp = 120000
+spdef = 0
+count = 1
+
+[[enemies]]
+name = "無職 無属性 小（10万）"
+attr = -1
+aff = "auto"
+hp = 100000
+count = 3

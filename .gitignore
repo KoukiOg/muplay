@@ -1,0 +1,34 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+
+# 診断・キャリブレーションで溜まる実機画像とログ（1000 枚以上になる）
+calib/
+dump/
+*.log
+.muplay/
+.scratch/
+
+# Local signing, tools, drafts, private inputs and emulator screenshots
+.local/
+.venv*/
+.env
+.env.*
+.pypirc
+*.pem
+*.key
+*.png
+*.jpg
+*.zip
+*.whl
+*.tar.gz
+farm.toml
+formation.json
+fgo-calc-src/

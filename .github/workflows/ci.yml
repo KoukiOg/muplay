@@ -1,0 +1,60 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+  workflow_call:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: windows-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.11", "3.12", "3.13", "3.14"]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m pip install ".[dev,vision]"
+      - run: python -X utf8 -m pytest --override-ini addopts= -q
+      - run: python -X utf8 tools/parity_calc.py
+      - run: python -m ruff check src tests tools examples
+        if: matrix.python == '3.12'
+      - run: python -m mypy
+        if: matrix.python == '3.12'
+
+  build:
+    needs: test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - run: python -m pip install build twine
+      - run: python -m build
+      - run: python -m twine check --strict dist/*
+      - run: python tools/check_dist.py
+      - name: Smoke test installed wheel without extras
+        run: |
+          python -m venv .venv-check
+          .venv-check/bin/python -m pip install --no-index dist/*.whl
+          .venv-check/bin/muplay --version
+          .venv-check/bin/muplay preview --config examples/fgo_farm.toml --force
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: dists
+          path: dist/
+          if-no-files-found: error
+          retention-days: 7
