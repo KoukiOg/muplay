@@ -190,11 +190,71 @@ class TestFgoData(unittest.TestCase):
         from muplay.fgo.data import data_version, index_by_id, load_data
 
         data = load_data()
-        self.assertEqual(len(data["svt"]), 475)
+        self.assertEqual(len(data["svt"]), 477)
         self.assertEqual(len(data["mc"]), 28)
         self.assertEqual(len(data["cur"]), 23)
         self.assertTrue(data_version(data).startswith("20"))
         self.assertIn(800100, index_by_id(data))
+
+    def test_santa_ids_and_growth(self) -> None:
+        from muplay.fgo import find_servant, load_data
+        from muplay.fgo.calc import svt_atk
+
+        data = load_data()
+        self.assertEqual(len({s["i"] for s in data["svt"]}), len(data["svt"]))
+        for name, identity, attack in [
+            ("ジャンヌ・ダルク・オルタ・サンタ", (488, 306500, 3, 5, 0, 90), [1784, 6723, 11545, 14834]),
+            ("天草四郎〔サンタ〕", (489, 506100, 5, 4, 0, 80), [1424, 5838, 8544, 12146]),
+        ]:
+            with self.subTest(name=name):
+                s = find_servant(data, name)
+                self.assertEqual(tuple(s[k] for k in ("no", "i", "c", "r", "a", "lm")), identity)
+                self.assertEqual([svt_atk(data, s, lv) for lv in (1, 50, s["lm"], 120)], attack)
+                self.assertEqual([len(s[k]) for k in ("sk", "np", "ap")], [3, 1, 3])
+        self.assertEqual(find_servant(data, "ジャンヌ･ダルク･オルタ･サンタ")["no"], 488)
+        self.assertEqual(find_servant(data, "ジャンヌ・ダルク・オルタ・サンタ・リリィ")["no"], 141)
+        self.assertEqual(find_servant(data, "天草四郎")["no"], 93)
+
+    def test_jeanne_santa_example(self) -> None:
+        from muplay.fgo import preview_min_damage
+
+        config = muplay.load_config(ROOT / "examples/fgo_santa.toml")
+        row = preview_min_damage(config)[0]
+        self.assertEqual((row.np_min, row.np_multi, row.chain_min), (24842, 74526, 52042))
+        self.assertEqual((row.kill_np, row.kill_chain), (0, 1))
+        config.formation.attack["se"] = True
+        row = preview_min_damage(config)[0]
+        self.assertEqual((row.np_min, row.np_multi, row.kill_np), (37263, 111789, 1))
+
+    def test_jeanne_santa_oc_and_post_np_crit(self) -> None:
+        from muplay.fgo import compute, default_state, load_data
+
+        state = default_state()
+        state["slots"][0].update(id=306500, used=[True, True, True])
+        result = compute(load_data(), state)
+        self.assertEqual(result["oc"], 2)
+        self.assertAlmostEqual(result["Tnp"]["card"][1], 0.35)
+        self.assertAlmostEqual(result["Tnp"]["np"], 0.3)
+        after = [i for i in result["items"] if i["grp"] == "npPost"]
+        self.assertEqual([(i["e"]["k"], i["val"], i["on"]) for i in after], [("crit", 500, False)])
+
+    def test_amakusa_santa_support_np(self) -> None:
+        from muplay.fgo import compute, default_state, load_data
+
+        state = default_state()
+        state["slots"][0]["id"] = 506100
+        state["att"].update(nplv=4, oc=5)
+        state["chain"]["cards"] = ["NP", "B", "A"]
+        result = compute(load_data(), state)
+        self.assertIsNone(result["np"])
+        self.assertEqual(result["rows"][0]["min"], 0)
+        self.assertGreater(result["rows"][1]["min"], 0)
+        self.assertAlmostEqual(result["Tnp"]["card"][2], 0.5)
+        self.assertAlmostEqual(result["Tnp"]["atk"], 0.1)
+        self.assertAlmostEqual(result["Tnp"]["crit"], 0.4)
+        traits = [i for i in result["items"] if i["e"]["k"] == "pow"]
+        self.assertEqual([(i["e"]["oi"][0], i["val"], i["on"]) for i in traits],
+                         [(300, 288, False), (303, 288, False), (10062, 288, False)])
 
     def test_find_servant_by_name(self) -> None:
         from muplay.fgo.data import find_servant, load_data

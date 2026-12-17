@@ -34,7 +34,7 @@ def check_dist() -> None:
     source |= {p.relative_to(ROOT).as_posix() for p in (ROOT / "tests").glob("test_*.py")}
     source |= {
         ".gitignore", "LICENSE", "README.md", "CHANGELOG.md", "pyproject.toml", "PKG-INFO",
-        "examples/fgo_farm.toml", "examples/manual_check.py", "tools/check_dist.py",
+        "examples/fgo_farm.toml", "examples/fgo_santa.toml", "examples/manual_check.py", "tools/check_dist.py",
         "tools/js_out.json", "tools/parity_calc.py", "tools/parity_calc.js",
     }
     with tarfile.open(sdist) as t:

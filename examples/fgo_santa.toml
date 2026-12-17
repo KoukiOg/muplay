@@ -1,0 +1,22 @@
+[formation]
+slots = ["ジャンヌ・ダルク・オルタ・サンタ"]
+atk_slot = 0
+skills_used = [[false, false, false]]
+
+[formation.attack]
+lv = 90
+nplv = 1
+oc = 1
+se = false
+
+[formation.chain]
+cards = ["NP", "A", "B"]
+crit = [false, false, false]
+ex = true
+
+[[enemies]]
+name = "人属性のアーチャー"
+cls = 2
+attr = 0
+hp = 35000
+count = 3

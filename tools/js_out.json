@@ -1,5 +1,5 @@
 {
- "n": 88,
+ "n": 96,
  "cases": [
   {
    "i": 0,
@@ -44876,6 +44876,4206 @@
       "applicable": true,
       "enabled": true,
       "on": true
+     }
+    ]
+   }
+  },
+  {
+   "i": 88,
+   "label": "488 混沌特攻 false",
+   "S": {
+    "slots": [
+     {
+      "id": 306500,
+      "ver": [
+       0,
+       0,
+       0
+      ],
+      "used": [
+       false,
+       false,
+       false
+      ],
+      "lv": [
+       10,
+       10,
+       10
+      ]
+     },
+     {
+      "id": null,
+      "ver": [
+       0,
+       0,
+       0
+      ],
+      "used": [
+       false,
+       false,
+       false
+      ],
+      "lv": [
+       10,
+       10,
+       10
+      ]
+     },
+     {
+      "id": null,
+      "ver": [
+       0,
+       0,
+       0
+      ],
+      "used": [
+       false,
+       false,
+       false
+      ],
+      "lv": [
+       10,
+       10,
+       10
+      ]
+     }
+    ],
+    "atkSlot": 0,
+    "att": {
+     "lv": 90,
+     "fou": 0,
+     "ce": 0,
+     "npv": 0,
+     "nplv": 1,
+     "oc": 1,
+     "append": false,
+     "cs": false,
+     "gs": false,
+     "hp": 100,
+     "se": false,
+     "seN": 0,
+     "atkOv": 0
+    },
+    "mc": {
+     "id": 1,
+     "lv": 10,
+     "used": [
+      false,
+      false,
+      false
+     ]
+    },
+    "enemy": {
+     "cls": 2,
+     "attr": 0,
+     "aff": "auto",
+     "spdef": 0,
+     "hp": 35000,
+     "n": 3
+    },
+    "extra": {
+     "ev": 0,
+     "atk": 0,
+     "def": 0,
+     "b": 0,
+     "a": 0,
+     "q": 0,
+     "np": 0,
+     "pow": 0,
+     "crit": 0,
+     "flat": 0,
+     "spd": 0
+    },
+    "ov": {},
+    "chain": {
+     "cards": [
+      "NP",
+      "A",
+      "B"
+     ],
+     "crit": [
+      false,
+      false,
+      false
+     ],
+     "ex": true
+    }
+   },
+   "out": {
+    "kill": {
+     "np": 0,
+     "chain": 1
+    },
+    "npMulti": {
+     "n": 3,
+     "min": 74526,
+     "avg": 82806,
+     "max": 91002
+    },
+    "np": {
+     "min": 24842,
+     "avg": 27602,
+     "max": 30334,
+     "base": 27602.363250000006,
+     "card": 1,
+     "oc": 1,
+     "parts": [
+      {
+       "mult": 4.5,
+       "se": 1,
+       "seKind": "toggle",
+       "seAuto": false,
+       "max": 0,
+       "npMod": 0
+      }
+     ]
+    },
+    "rows": [
+     {
+      "label": "宝具",
+      "card": 1,
+      "crit": null,
+      "b": 27602.363250000006,
+      "flat": 0,
+      "min": 24842,
+      "avg": 27602,
+      "max": 30334
+     },
+     {
+      "label": "2枚目",
+      "card": 1,
+      "crit": false,
+      "b": 7360.630200000001,
+      "flat": 0,
+      "min": 6624,
+      "avg": 7360,
+      "max": 8089
+     },
+     {
+      "label": "3枚目",
+      "card": 2,
+      "crit": false,
+      "b": 11710.093499999999,
+      "flat": 0,
+      "min": 10539,
+      "avg": 11710,
+      "max": 12869
+     },
+     {
+      "label": "Extra",
+      "card": 4,
+      "crit": null,
+      "b": 11152.470000000001,
+      "flat": 0,
+      "min": 10037,
+      "avg": 11152,
+      "max": 12256
+     }
+    ],
+    "total": {
+     "min": 52042,
+     "avg": 57824,
+     "max": 63548
+    },
+    "flags": {
+     "mighty": false,
+     "bChain": false,
+     "same": false,
+     "firstB": 0
+    },
+    "atk": 11545,
+    "autoAtk": 11545,
+    "oc": 1,
+    "classAtk": 1.05,
+    "aff": 2,
+    "autoAff": 2,
+    "attr": 1,
+    "lv": 90,
+    "Tbase": {
+     "atk": 0,
+     "def": 0,
+     "card": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "catk": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "cnp": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "np": 0,
+     "pow": 0,
+     "crit": 0.1,
+     "critc": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "flat": 0,
+     "boost": 0,
+     "oc": 0,
+     "spd": 0,
+     "spdef": 0
+    },
+    "Tnp": {
+     "atk": 0,
+     "def": 0,
+     "card": [
+      0,
+      0.1,
+      0,
+      0,
+      0
+     ],
+     "catk": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "cnp": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "np": 0,
+     "pow": 0,
+     "crit": 0.1,
+     "critc": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "flat": 0,
+     "boost": 0,
+     "oc": 0,
+     "spd": 0,
+     "spdef": 0
+    },
+    "items": [
+     {
+      "key": "s0.0.0.0",
+      "grp": "s0.0",
+      "val": 200,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "s0.0.0.1",
+      "grp": "s0.0",
+      "val": 200,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "s0.1.0.0",
+      "grp": "s0.1",
+      "val": 300,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "s0.1.0.1",
+      "grp": "s0.1",
+      "val": 300,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "s0.2.0.0",
+      "grp": "s0.2",
+      "val": 1,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "m1.1.0",
+      "grp": "m.1",
+      "val": 500,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "p306500.0",
+      "grp": "p",
+      "val": 100,
+      "used": true,
+      "applicable": true,
+      "enabled": true,
+      "on": true
+     },
+     {
+      "key": "a306500.0",
+      "grp": "a",
+      "val": 500,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "a306500.1",
+      "grp": "a",
+      "val": 300,
+      "used": false,
+      "applicable": true,
+      "enabled": false,
+      "on": false
+     },
+     {
+      "key": "a306500.2",
+      "grp": "a",
+      "val": 300,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "cs.0",
+      "grp": "cs",
+      "val": 500,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "cs.1",
+      "grp": "cs",
+      "val": 200,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "cs.2",
+      "grp": "cs",
+      "val": 200,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "cs.3",
+      "grp": "cs",
+      "val": 200,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "cs.4",
+      "grp": "cs",
+      "val": 100,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "cs.5",
+      "grp": "cs",
+      "val": 400,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "cs.6",
+      "grp": "cs",
+      "val": 200,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "cs.7",
+      "grp": "cs",
+      "val": 600,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "cs.8",
+      "grp": "cs",
+      "val": 100,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "gs.0",
+      "grp": "gs",
+      "val": 500,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "gs.1",
+      "grp": "gs",
+      "val": 500,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "gs.2",
+      "grp": "gs",
+      "val": 500,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "gs.3",
+      "grp": "gs",
+      "val": 2000,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "n306500.0.0",
+      "grp": "npPre",
+      "val": 100,
+      "used": true,
+      "applicable": true,
+      "enabled": true,
+      "on": true
+     },
+     {
+      "key": "n306500.0.2",
+      "grp": "npPost",
+      "val": 500,
+      "used": true,
+      "applicable": true,
+      "enabled": false,
+      "on": false
+     }
+    ]
+   }
+  },
+  {
+   "i": 89,
+   "label": "488 混沌特攻 true",
+   "S": {
+    "slots": [
+     {
+      "id": 306500,
+      "ver": [
+       0,
+       0,
+       0
+      ],
+      "used": [
+       false,
+       false,
+       false
+      ],
+      "lv": [
+       10,
+       10,
+       10
+      ]
+     },
+     {
+      "id": null,
+      "ver": [
+       0,
+       0,
+       0
+      ],
+      "used": [
+       false,
+       false,
+       false
+      ],
+      "lv": [
+       10,
+       10,
+       10
+      ]
+     },
+     {
+      "id": null,
+      "ver": [
+       0,
+       0,
+       0
+      ],
+      "used": [
+       false,
+       false,
+       false
+      ],
+      "lv": [
+       10,
+       10,
+       10
+      ]
+     }
+    ],
+    "atkSlot": 0,
+    "att": {
+     "lv": 90,
+     "fou": 0,
+     "ce": 0,
+     "npv": 0,
+     "nplv": 1,
+     "oc": 1,
+     "append": false,
+     "cs": false,
+     "gs": false,
+     "hp": 100,
+     "se": true,
+     "seN": 0,
+     "atkOv": 0
+    },
+    "mc": {
+     "id": 1,
+     "lv": 10,
+     "used": [
+      false,
+      false,
+      false
+     ]
+    },
+    "enemy": {
+     "cls": 2,
+     "attr": 0,
+     "aff": "auto",
+     "spdef": 0,
+     "hp": 35000,
+     "n": 3
+    },
+    "extra": {
+     "ev": 0,
+     "atk": 0,
+     "def": 0,
+     "b": 0,
+     "a": 0,
+     "q": 0,
+     "np": 0,
+     "pow": 0,
+     "crit": 0,
+     "flat": 0,
+     "spd": 0
+    },
+    "ov": {},
+    "chain": {
+     "cards": [
+      "NP",
+      "A",
+      "B"
+     ],
+     "crit": [
+      false,
+      false,
+      false
+     ],
+     "ex": true
+    }
+   },
+   "out": {
+    "kill": {
+     "np": 1,
+     "chain": 1
+    },
+    "npMulti": {
+     "n": 3,
+     "min": 111789,
+     "avg": 124209,
+     "max": 136506
+    },
+    "np": {
+     "min": 37263,
+     "avg": 41403,
+     "max": 45502,
+     "base": 41403.54487500001,
+     "card": 1,
+     "oc": 1,
+     "parts": [
+      {
+       "mult": 4.5,
+       "se": 1.5,
+       "seKind": "toggle",
+       "seAuto": false,
+       "max": 0,
+       "npMod": 0
+      }
+     ]
+    },
+    "rows": [
+     {
+      "label": "宝具",
+      "card": 1,
+      "crit": null,
+      "b": 41403.54487500001,
+      "flat": 0,
+      "min": 37263,
+      "avg": 41403,
+      "max": 45502
+     },
+     {
+      "label": "2枚目",
+      "card": 1,
+      "crit": false,
+      "b": 7360.630200000001,
+      "flat": 0,
+      "min": 6624,
+      "avg": 7360,
+      "max": 8089
+     },
+     {
+      "label": "3枚目",
+      "card": 2,
+      "crit": false,
+      "b": 11710.093499999999,
+      "flat": 0,
+      "min": 10539,
+      "avg": 11710,
+      "max": 12869
+     },
+     {
+      "label": "Extra",
+      "card": 4,
+      "crit": null,
+      "b": 11152.470000000001,
+      "flat": 0,
+      "min": 10037,
+      "avg": 11152,
+      "max": 12256
+     }
+    ],
+    "total": {
+     "min": 64463,
+     "avg": 71625,
+     "max": 78716
+    },
+    "flags": {
+     "mighty": false,
+     "bChain": false,
+     "same": false,
+     "firstB": 0
+    },
+    "atk": 11545,
+    "autoAtk": 11545,
+    "oc": 1,
+    "classAtk": 1.05,
+    "aff": 2,
+    "autoAff": 2,
+    "attr": 1,
+    "lv": 90,
+    "Tbase": {
+     "atk": 0,
+     "def": 0,
+     "card": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "catk": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "cnp": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "np": 0,
+     "pow": 0,
+     "crit": 0.1,
+     "critc": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "flat": 0,
+     "boost": 0,
+     "oc": 0,
+     "spd": 0,
+     "spdef": 0
+    },
+    "Tnp": {
+     "atk": 0,
+     "def": 0,
+     "card": [
+      0,
+      0.1,
+      0,
+      0,
+      0
+     ],
+     "catk": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "cnp": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "np": 0,
+     "pow": 0,
+     "crit": 0.1,
+     "critc": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "flat": 0,
+     "boost": 0,
+     "oc": 0,
+     "spd": 0,
+     "spdef": 0
+    },
+    "items": [
+     {
+      "key": "s0.0.0.0",
+      "grp": "s0.0",
+      "val": 200,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "s0.0.0.1",
+      "grp": "s0.0",
+      "val": 200,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "s0.1.0.0",
+      "grp": "s0.1",
+      "val": 300,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "s0.1.0.1",
+      "grp": "s0.1",
+      "val": 300,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "s0.2.0.0",
+      "grp": "s0.2",
+      "val": 1,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "m1.1.0",
+      "grp": "m.1",
+      "val": 500,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "p306500.0",
+      "grp": "p",
+      "val": 100,
+      "used": true,
+      "applicable": true,
+      "enabled": true,
+      "on": true
+     },
+     {
+      "key": "a306500.0",
+      "grp": "a",
+      "val": 500,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "a306500.1",
+      "grp": "a",
+      "val": 300,
+      "used": false,
+      "applicable": true,
+      "enabled": false,
+      "on": false
+     },
+     {
+      "key": "a306500.2",
+      "grp": "a",
+      "val": 300,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "cs.0",
+      "grp": "cs",
+      "val": 500,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "cs.1",
+      "grp": "cs",
+      "val": 200,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "cs.2",
+      "grp": "cs",
+      "val": 200,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "cs.3",
+      "grp": "cs",
+      "val": 200,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "cs.4",
+      "grp": "cs",
+      "val": 100,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "cs.5",
+      "grp": "cs",
+      "val": 400,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "cs.6",
+      "grp": "cs",
+      "val": 200,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "cs.7",
+      "grp": "cs",
+      "val": 600,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "cs.8",
+      "grp": "cs",
+      "val": 100,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "gs.0",
+      "grp": "gs",
+      "val": 500,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "gs.1",
+      "grp": "gs",
+      "val": 500,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "gs.2",
+      "grp": "gs",
+      "val": 500,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "gs.3",
+      "grp": "gs",
+      "val": 2000,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "n306500.0.0",
+      "grp": "npPre",
+      "val": 100,
+      "used": true,
+      "applicable": true,
+      "enabled": true,
+      "on": true
+     },
+     {
+      "key": "n306500.0.2",
+      "grp": "npPost",
+      "val": 500,
+      "used": true,
+      "applicable": true,
+      "enabled": false,
+      "on": false
+     }
+    ]
+   }
+  },
+  {
+   "i": 90,
+   "label": "488 全スキルと OC 加算",
+   "S": {
+    "slots": [
+     {
+      "id": 306500,
+      "ver": [
+       0,
+       0,
+       0
+      ],
+      "used": [
+       true,
+       true,
+       true
+      ],
+      "lv": [
+       10,
+       10,
+       10
+      ]
+     },
+     {
+      "id": null,
+      "ver": [
+       0,
+       0,
+       0
+      ],
+      "used": [
+       false,
+       false,
+       false
+      ],
+      "lv": [
+       10,
+       10,
+       10
+      ]
+     },
+     {
+      "id": null,
+      "ver": [
+       0,
+       0,
+       0
+      ],
+      "used": [
+       false,
+       false,
+       false
+      ],
+      "lv": [
+       10,
+       10,
+       10
+      ]
+     }
+    ],
+    "atkSlot": 0,
+    "att": {
+     "lv": 90,
+     "fou": 0,
+     "ce": 0,
+     "npv": 0,
+     "nplv": 1,
+     "oc": 1,
+     "append": false,
+     "cs": false,
+     "gs": false,
+     "hp": 100,
+     "se": null,
+     "seN": 0,
+     "atkOv": 0
+    },
+    "mc": {
+     "id": 1,
+     "lv": 10,
+     "used": [
+      false,
+      false,
+      false
+     ]
+    },
+    "enemy": {
+     "cls": 2,
+     "attr": 0,
+     "aff": "auto",
+     "spdef": 0,
+     "hp": 35000,
+     "n": 1
+    },
+    "extra": {
+     "ev": 0,
+     "atk": 0,
+     "def": 0,
+     "b": 0,
+     "a": 0,
+     "q": 0,
+     "np": 0,
+     "pow": 0,
+     "crit": 0,
+     "flat": 0,
+     "spd": 0
+    },
+    "ov": {},
+    "chain": {
+     "cards": [
+      "NP",
+      "A",
+      "B"
+     ],
+     "crit": [
+      false,
+      false,
+      false
+     ],
+     "ex": true
+    }
+   },
+   "out": {
+    "kill": {
+     "np": 1,
+     "chain": 1
+    },
+    "npMulti": null,
+    "np": {
+     "min": 39634,
+     "avg": 44038,
+     "max": 48398,
+     "base": 44038.31591250001,
+     "card": 1,
+     "oc": 2,
+     "parts": [
+      {
+       "mult": 4.5,
+       "se": 1,
+       "seKind": "toggle",
+       "seAuto": false,
+       "max": 0,
+       "npMod": 0.3
+      }
+     ]
+    },
+    "rows": [
+     {
+      "label": "宝具",
+      "card": 1,
+      "crit": null,
+      "b": 44038.31591250001,
+      "flat": 0,
+      "min": 39634,
+      "avg": 44038,
+      "max": 48398
+     },
+     {
+      "label": "2枚目",
+      "card": 1,
+      "crit": false,
+      "b": 9033.500700000002,
+      "flat": 0,
+      "min": 8130,
+      "avg": 9033,
+      "max": 9927
+     },
+     {
+      "label": "3枚目",
+      "card": 2,
+      "crit": false,
+      "b": 11710.093499999999,
+      "flat": 0,
+      "min": 10539,
+      "avg": 11710,
+      "max": 12869
+     },
+     {
+      "label": "Extra",
+      "card": 4,
+      "crit": null,
+      "b": 11152.470000000001,
+      "flat": 0,
+      "min": 10037,
+      "avg": 11152,
+      "max": 12256
+     }
+    ],
+    "total": {
+     "min": 68340,
+     "avg": 75933,
+     "max": 83450
+    },
+    "flags": {
+     "mighty": false,
+     "bChain": false,
+     "same": false,
+     "firstB": 0
+    },
+    "atk": 11545,
+    "autoAtk": 11545,
+    "oc": 2,
+    "classAtk": 1.05,
+    "aff": 2,
+    "autoAff": 2,
+    "attr": 1,
+    "lv": 90,
+    "Tbase": {
+     "atk": 0,
+     "def": 0,
+     "card": [
+      0,
+      0.2,
+      0,
+      0.2,
+      0
+     ],
+     "catk": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "cnp": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "np": 0.3,
+     "pow": 0,
+     "crit": 0.4,
+     "critc": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "flat": 0,
+     "boost": 0,
+     "oc": 1,
+     "spd": 0,
+     "spdef": 0
+    },
+    "Tnp": {
+     "atk": 0,
+     "def": 0,
+     "card": [
+      0,
+      0.35,
+      0,
+      0.2,
+      0
+     ],
+     "catk": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "cnp": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "np": 0.3,
+     "pow": 0,
+     "crit": 0.4,
+     "critc": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "flat": 0,
+     "boost": 0,
+     "oc": 1,
+     "spd": 0,
+     "spdef": 0
+    },
+    "items": [
+     {
+      "key": "s0.0.0.0",
+      "grp": "s0.0",
+      "val": 200,
+      "used": true,
+      "applicable": true,
+      "enabled": true,
+      "on": true
+     },
+     {
+      "key": "s0.0.0.1",
+      "grp": "s0.0",
+      "val": 200,
+      "used": true,
+      "applicable": true,
+      "enabled": true,
+      "on": true
+     },
+     {
+      "key": "s0.1.0.0",
+      "grp": "s0.1",
+      "val": 300,
+      "used": true,
+      "applicable": true,
+      "enabled": true,
+      "on": true
+     },
+     {
+      "key": "s0.1.0.1",
+      "grp": "s0.1",
+      "val": 300,
+      "used": true,
+      "applicable": true,
+      "enabled": true,
+      "on": true
+     },
+     {
+      "key": "s0.2.0.0",
+      "grp": "s0.2",
+      "val": 1,
+      "used": true,
+      "applicable": true,
+      "enabled": true,
+      "on": true
+     },
+     {
+      "key": "m1.1.0",
+      "grp": "m.1",
+      "val": 500,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "p306500.0",
+      "grp": "p",
+      "val": 100,
+      "used": true,
+      "applicable": true,
+      "enabled": true,
+      "on": true
+     },
+     {
+      "key": "a306500.0",
+      "grp": "a",
+      "val": 500,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "a306500.1",
+      "grp": "a",
+      "val": 300,
+      "used": false,
+      "applicable": true,
+      "enabled": false,
+      "on": false
+     },
+     {
+      "key": "a306500.2",
+      "grp": "a",
+      "val": 300,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "cs.0",
+      "grp": "cs",
+      "val": 500,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "cs.1",
+      "grp": "cs",
+      "val": 200,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "cs.2",
+      "grp": "cs",
+      "val": 200,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "cs.3",
+      "grp": "cs",
+      "val": 200,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "cs.4",
+      "grp": "cs",
+      "val": 100,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "cs.5",
+      "grp": "cs",
+      "val": 400,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "cs.6",
+      "grp": "cs",
+      "val": 200,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "cs.7",
+      "grp": "cs",
+      "val": 600,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "cs.8",
+      "grp": "cs",
+      "val": 100,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "gs.0",
+      "grp": "gs",
+      "val": 500,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "gs.1",
+      "grp": "gs",
+      "val": 500,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "gs.2",
+      "grp": "gs",
+      "val": 500,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "gs.3",
+      "grp": "gs",
+      "val": 2000,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "n306500.0.0",
+      "grp": "npPre",
+      "val": 150,
+      "used": true,
+      "applicable": true,
+      "enabled": true,
+      "on": true
+     },
+     {
+      "key": "n306500.0.2",
+      "grp": "npPost",
+      "val": 500,
+      "used": true,
+      "applicable": true,
+      "enabled": false,
+      "on": false
+     }
+    ]
+   }
+  },
+  {
+   "i": 91,
+   "label": "488 OC 上限とアペンド",
+   "S": {
+    "slots": [
+     {
+      "id": 306500,
+      "ver": [
+       0,
+       0,
+       0
+      ],
+      "used": [
+       false,
+       false,
+       true
+      ],
+      "lv": [
+       10,
+       10,
+       10
+      ]
+     },
+     {
+      "id": null,
+      "ver": [
+       0,
+       0,
+       0
+      ],
+      "used": [
+       false,
+       false,
+       false
+      ],
+      "lv": [
+       10,
+       10,
+       10
+      ]
+     },
+     {
+      "id": null,
+      "ver": [
+       0,
+       0,
+       0
+      ],
+      "used": [
+       false,
+       false,
+       false
+      ],
+      "lv": [
+       10,
+       10,
+       10
+      ]
+     }
+    ],
+    "atkSlot": 0,
+    "att": {
+     "lv": 90,
+     "fou": 0,
+     "ce": 0,
+     "npv": 0,
+     "nplv": 5,
+     "oc": 5,
+     "append": true,
+     "cs": false,
+     "gs": false,
+     "hp": 100,
+     "se": null,
+     "seN": 0,
+     "atkOv": 0
+    },
+    "mc": {
+     "id": 1,
+     "lv": 10,
+     "used": [
+      false,
+      false,
+      false
+     ]
+    },
+    "enemy": {
+     "cls": 11,
+     "attr": 0,
+     "aff": "auto",
+     "spdef": 0,
+     "hp": 35000,
+     "n": 1
+    },
+    "extra": {
+     "ev": 0,
+     "atk": 0,
+     "def": 0,
+     "b": 0,
+     "a": 0,
+     "q": 0,
+     "np": 0,
+     "pow": 0,
+     "crit": 0,
+     "flat": 0,
+     "spd": 0
+    },
+    "ov": {},
+    "chain": {
+     "cards": [
+      "NP",
+      "A",
+      "B"
+     ],
+     "crit": [
+      false,
+      false,
+      false
+     ],
+     "ex": true
+    }
+   },
+   "out": {
+    "kill": {
+     "np": 0.545,
+     "chain": 1
+    },
+    "npMulti": null,
+    "np": {
+     "min": 31805,
+     "avg": 35339,
+     "max": 38837,
+     "base": 35339.3893125,
+     "card": 1,
+     "oc": 5,
+     "parts": [
+      {
+       "mult": 7.5,
+       "se": 1,
+       "seKind": "toggle",
+       "seAuto": false,
+       "max": 0,
+       "npMod": 0
+      }
+     ]
+    },
+    "rows": [
+     {
+      "label": "宝具",
+      "card": 1,
+      "crit": null,
+      "b": 35339.3893125,
+      "flat": 0,
+      "min": 31805,
+      "avg": 35339,
+      "max": 38837
+     },
+     {
+      "label": "2枚目",
+      "card": 1,
+      "crit": false,
+      "b": 5654.3022900000005,
+      "flat": 0,
+      "min": 5088,
+      "avg": 5654,
+      "max": 6214
+     },
+     {
+      "label": "3枚目",
+      "card": 2,
+      "crit": false,
+      "b": 7611.560774999999,
+      "flat": 0,
+      "min": 6850,
+      "avg": 7611,
+      "max": 8365
+     },
+     {
+      "label": "Extra",
+      "card": 4,
+      "crit": null,
+      "b": 10873.65825,
+      "flat": 0,
+      "min": 9786,
+      "avg": 10873,
+      "max": 11950
+     }
+    ],
+    "total": {
+     "min": 53529,
+     "avg": 59477,
+     "max": 65366
+    },
+    "flags": {
+     "mighty": false,
+     "bChain": false,
+     "same": false,
+     "firstB": 0
+    },
+    "atk": 11545,
+    "autoAtk": 11545,
+    "oc": 5,
+    "classAtk": 1.05,
+    "aff": 1,
+    "autoAff": 1,
+    "attr": 1,
+    "lv": 90,
+    "Tbase": {
+     "atk": 0.3,
+     "def": 0,
+     "card": [
+      0,
+      0,
+      0,
+      0,
+      0.5
+     ],
+     "catk": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "cnp": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "np": 0,
+     "pow": 0,
+     "crit": 0.4,
+     "critc": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "flat": 0,
+     "boost": 0,
+     "oc": 1,
+     "spd": 0,
+     "spdef": 0
+    },
+    "Tnp": {
+     "atk": 0.3,
+     "def": 0,
+     "card": [
+      0,
+      0.3,
+      0,
+      0,
+      0.5
+     ],
+     "catk": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "cnp": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "np": 0,
+     "pow": 0,
+     "crit": 0.4,
+     "critc": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "flat": 0,
+     "boost": 0,
+     "oc": 1,
+     "spd": 0,
+     "spdef": 0
+    },
+    "items": [
+     {
+      "key": "s0.0.0.0",
+      "grp": "s0.0",
+      "val": 200,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "s0.0.0.1",
+      "grp": "s0.0",
+      "val": 200,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "s0.1.0.0",
+      "grp": "s0.1",
+      "val": 300,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "s0.1.0.1",
+      "grp": "s0.1",
+      "val": 300,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "s0.2.0.0",
+      "grp": "s0.2",
+      "val": 1,
+      "used": true,
+      "applicable": true,
+      "enabled": true,
+      "on": true
+     },
+     {
+      "key": "m1.1.0",
+      "grp": "m.1",
+      "val": 500,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "p306500.0",
+      "grp": "p",
+      "val": 100,
+      "used": true,
+      "applicable": true,
+      "enabled": true,
+      "on": true
+     },
+     {
+      "key": "a306500.0",
+      "grp": "a",
+      "val": 500,
+      "used": true,
+      "applicable": true,
+      "enabled": true,
+      "on": true
+     },
+     {
+      "key": "a306500.1",
+      "grp": "a",
+      "val": 300,
+      "used": true,
+      "applicable": true,
+      "enabled": true,
+      "on": true
+     },
+     {
+      "key": "a306500.2",
+      "grp": "a",
+      "val": 300,
+      "used": true,
+      "applicable": true,
+      "enabled": true,
+      "on": true
+     },
+     {
+      "key": "cs.0",
+      "grp": "cs",
+      "val": 500,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "cs.1",
+      "grp": "cs",
+      "val": 200,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "cs.2",
+      "grp": "cs",
+      "val": 200,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "cs.3",
+      "grp": "cs",
+      "val": 200,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "cs.4",
+      "grp": "cs",
+      "val": 100,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "cs.5",
+      "grp": "cs",
+      "val": 400,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "cs.6",
+      "grp": "cs",
+      "val": 200,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "cs.7",
+      "grp": "cs",
+      "val": 600,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "cs.8",
+      "grp": "cs",
+      "val": 100,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "gs.0",
+      "grp": "gs",
+      "val": 500,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "gs.1",
+      "grp": "gs",
+      "val": 500,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "gs.2",
+      "grp": "gs",
+      "val": 500,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "gs.3",
+      "grp": "gs",
+      "val": 2000,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "n306500.0.0",
+      "grp": "npPre",
+      "val": 300,
+      "used": true,
+      "applicable": true,
+      "enabled": true,
+      "on": true
+     },
+     {
+      "key": "n306500.0.2",
+      "grp": "npPost",
+      "val": 500,
+      "used": true,
+      "applicable": true,
+      "enabled": false,
+      "on": false
+     }
+    ]
+   }
+  },
+  {
+   "i": 92,
+   "label": "489 非攻撃宝具と追撃 OC1",
+   "S": {
+    "slots": [
+     {
+      "id": 506100,
+      "ver": [
+       0,
+       0,
+       0
+      ],
+      "used": [
+       true,
+       true,
+       true
+      ],
+      "lv": [
+       10,
+       10,
+       10
+      ]
+     },
+     {
+      "id": null,
+      "ver": [
+       0,
+       0,
+       0
+      ],
+      "used": [
+       false,
+       false,
+       false
+      ],
+      "lv": [
+       10,
+       10,
+       10
+      ]
+     },
+     {
+      "id": null,
+      "ver": [
+       0,
+       0,
+       0
+      ],
+      "used": [
+       false,
+       false,
+       false
+      ],
+      "lv": [
+       10,
+       10,
+       10
+      ]
+     }
+    ],
+    "atkSlot": 0,
+    "att": {
+     "lv": 80,
+     "fou": 0,
+     "ce": 0,
+     "npv": 0,
+     "nplv": 1,
+     "oc": 1,
+     "append": false,
+     "cs": false,
+     "gs": false,
+     "hp": 100,
+     "se": null,
+     "seN": 0,
+     "atkOv": 0
+    },
+    "mc": {
+     "id": 1,
+     "lv": 10,
+     "used": [
+      false,
+      false,
+      false
+     ]
+    },
+    "enemy": {
+     "cls": 2,
+     "attr": 0,
+     "aff": "auto",
+     "spdef": 0,
+     "hp": 35000,
+     "n": 1
+    },
+    "extra": {
+     "ev": 0,
+     "atk": 0,
+     "def": 0,
+     "b": 0,
+     "a": 0,
+     "q": 0,
+     "np": 0,
+     "pow": 0,
+     "crit": 0,
+     "flat": 0,
+     "spd": 0
+    },
+    "ov": {},
+    "chain": {
+     "cards": [
+      "NP",
+      "A",
+      "B"
+     ],
+     "crit": [
+      false,
+      false,
+      true
+     ],
+     "ex": true
+    }
+   },
+   "out": {
+    "kill": {
+     "np": null,
+     "chain": 1
+    },
+    "npMulti": null,
+    "np": null,
+    "rows": [
+     {
+      "label": "宝具(攻撃なし)",
+      "card": 2,
+      "crit": null,
+      "b": null,
+      "flat": null,
+      "min": 0,
+      "avg": 0,
+      "max": 0
+     },
+     {
+      "label": "2枚目",
+      "card": 1,
+      "crit": false,
+      "b": 4803.539328,
+      "flat": 0,
+      "min": 4323,
+      "avg": 4803,
+      "max": 5279
+     },
+     {
+      "label": "3枚目",
+      "card": 2,
+      "crit": true,
+      "b": 34342.83014399999,
+      "flat": 0,
+      "min": 30908,
+      "avg": 34342,
+      "max": 37742
+     },
+     {
+      "label": "Extra",
+      "card": 4,
+      "crit": null,
+      "b": 7428.1536,
+      "flat": 0,
+      "min": 6685,
+      "avg": 7428,
+      "max": 8163
+     }
+    ],
+    "total": {
+     "min": 41916,
+     "avg": 46573,
+     "max": 51184
+    },
+    "flags": {
+     "mighty": false,
+     "bChain": false,
+     "same": false,
+     "firstB": 0.5
+    },
+    "atk": 8544,
+    "autoAtk": 8544,
+    "oc": 1,
+    "classAtk": 0.9,
+    "aff": 1,
+    "autoAff": 1,
+    "attr": 1,
+    "lv": 80,
+    "Tbase": {
+     "atk": 0.4,
+     "def": 0,
+     "card": [
+      0,
+      0.2,
+      0.2,
+      0,
+      0
+     ],
+     "catk": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "cnp": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "np": 0,
+     "pow": 0,
+     "crit": 0.6,
+     "critc": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "flat": 0,
+     "boost": 0,
+     "oc": 0,
+     "spd": 0,
+     "spdef": 0
+    },
+    "Tnp": {
+     "atk": 0.4,
+     "def": 0,
+     "card": [
+      0,
+      0.2,
+      0.5,
+      0,
+      0
+     ],
+     "catk": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "cnp": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "np": 0,
+     "pow": 0,
+     "crit": 0.8999999999999999,
+     "critc": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "flat": 0,
+     "boost": 0,
+     "oc": 0,
+     "spd": 0,
+     "spdef": 0
+    },
+    "items": [
+     {
+      "key": "s0.0.0.0",
+      "grp": "s0.0",
+      "val": 200,
+      "used": true,
+      "applicable": true,
+      "enabled": true,
+      "on": true
+     },
+     {
+      "key": "s0.0.0.1",
+      "grp": "s0.0",
+      "val": 200,
+      "used": true,
+      "applicable": true,
+      "enabled": true,
+      "on": true
+     },
+     {
+      "key": "s0.1.0.0",
+      "grp": "s0.1",
+      "val": 500,
+      "used": true,
+      "applicable": true,
+      "enabled": true,
+      "on": true
+     },
+     {
+      "key": "s0.2.0.0",
+      "grp": "s0.2",
+      "val": 300,
+      "used": true,
+      "applicable": true,
+      "enabled": true,
+      "on": true
+     },
+     {
+      "key": "m1.1.0",
+      "grp": "m.1",
+      "val": 500,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "p506100.0",
+      "grp": "p",
+      "val": 100,
+      "used": true,
+      "applicable": true,
+      "enabled": true,
+      "on": true
+     },
+     {
+      "key": "p506100.1",
+      "grp": "p",
+      "val": 100,
+      "used": true,
+      "applicable": true,
+      "enabled": true,
+      "on": true
+     },
+     {
+      "key": "a506100.0",
+      "grp": "a",
+      "val": 500,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "a506100.1",
+      "grp": "a",
+      "val": 300,
+      "used": false,
+      "applicable": true,
+      "enabled": false,
+      "on": false
+     },
+     {
+      "key": "a506100.2",
+      "grp": "a",
+      "val": 300,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "cs.0",
+      "grp": "cs",
+      "val": 500,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "cs.1",
+      "grp": "cs",
+      "val": 200,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "cs.2",
+      "grp": "cs",
+      "val": 200,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "cs.3",
+      "grp": "cs",
+      "val": 200,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "cs.4",
+      "grp": "cs",
+      "val": 100,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "cs.5",
+      "grp": "cs",
+      "val": 400,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "cs.6",
+      "grp": "cs",
+      "val": 200,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "cs.7",
+      "grp": "cs",
+      "val": 600,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "cs.8",
+      "grp": "cs",
+      "val": 100,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "gs.0",
+      "grp": "gs",
+      "val": 500,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "gs.1",
+      "grp": "gs",
+      "val": 500,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "gs.2",
+      "grp": "gs",
+      "val": 500,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "gs.3",
+      "grp": "gs",
+      "val": 2000,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "n506100.0.0",
+      "grp": "npPre",
+      "val": 300,
+      "used": true,
+      "applicable": true,
+      "enabled": true,
+      "on": true
+     },
+     {
+      "key": "n506100.0.1",
+      "grp": "npPre",
+      "val": 200,
+      "used": true,
+      "applicable": true,
+      "enabled": false,
+      "on": false
+     },
+     {
+      "key": "n506100.0.2",
+      "grp": "npPre",
+      "val": 200,
+      "used": true,
+      "applicable": true,
+      "enabled": false,
+      "on": false
+     },
+     {
+      "key": "n506100.0.3",
+      "grp": "npPre",
+      "val": 200,
+      "used": true,
+      "applicable": true,
+      "enabled": false,
+      "on": false
+     },
+     {
+      "key": "n506100.0.4",
+      "grp": "npPre",
+      "val": 300,
+      "used": true,
+      "applicable": true,
+      "enabled": true,
+      "on": true
+     }
+    ]
+   }
+  },
+  {
+   "i": 93,
+   "label": "489 非攻撃宝具と追撃 OC5",
+   "S": {
+    "slots": [
+     {
+      "id": 506100,
+      "ver": [
+       0,
+       0,
+       0
+      ],
+      "used": [
+       true,
+       true,
+       true
+      ],
+      "lv": [
+       10,
+       10,
+       10
+      ]
+     },
+     {
+      "id": null,
+      "ver": [
+       0,
+       0,
+       0
+      ],
+      "used": [
+       false,
+       false,
+       false
+      ],
+      "lv": [
+       10,
+       10,
+       10
+      ]
+     },
+     {
+      "id": null,
+      "ver": [
+       0,
+       0,
+       0
+      ],
+      "used": [
+       false,
+       false,
+       false
+      ],
+      "lv": [
+       10,
+       10,
+       10
+      ]
+     }
+    ],
+    "atkSlot": 0,
+    "att": {
+     "lv": 80,
+     "fou": 0,
+     "ce": 0,
+     "npv": 0,
+     "nplv": 1,
+     "oc": 5,
+     "append": false,
+     "cs": false,
+     "gs": false,
+     "hp": 100,
+     "se": null,
+     "seN": 0,
+     "atkOv": 0
+    },
+    "mc": {
+     "id": 1,
+     "lv": 10,
+     "used": [
+      false,
+      false,
+      false
+     ]
+    },
+    "enemy": {
+     "cls": 2,
+     "attr": 0,
+     "aff": "auto",
+     "spdef": 0,
+     "hp": 35000,
+     "n": 1
+    },
+    "extra": {
+     "ev": 0,
+     "atk": 0,
+     "def": 0,
+     "b": 0,
+     "a": 0,
+     "q": 0,
+     "np": 0,
+     "pow": 0,
+     "crit": 0,
+     "flat": 0,
+     "spd": 0
+    },
+    "ov": {},
+    "chain": {
+     "cards": [
+      "NP",
+      "A",
+      "B"
+     ],
+     "crit": [
+      false,
+      false,
+      true
+     ],
+     "ex": true
+    }
+   },
+   "out": {
+    "kill": {
+     "np": null,
+     "chain": 1
+    },
+    "npMulti": null,
+    "np": null,
+    "rows": [
+     {
+      "label": "宝具(攻撃なし)",
+      "card": 2,
+      "crit": null,
+      "b": null,
+      "flat": null,
+      "min": 0,
+      "avg": 0,
+      "max": 0
+     },
+     {
+      "label": "2枚目",
+      "card": 1,
+      "crit": false,
+      "b": 4803.539328,
+      "flat": 0,
+      "min": 4323,
+      "avg": 4803,
+      "max": 5279
+     },
+     {
+      "label": "3枚目",
+      "card": 2,
+      "crit": true,
+      "b": 38294.60785919999,
+      "flat": 0,
+      "min": 34465,
+      "avg": 38294,
+      "max": 42085
+     },
+     {
+      "label": "Extra",
+      "card": 4,
+      "crit": null,
+      "b": 7428.1536,
+      "flat": 0,
+      "min": 6685,
+      "avg": 7428,
+      "max": 8163
+     }
+    ],
+    "total": {
+     "min": 45473,
+     "avg": 50525,
+     "max": 55527
+    },
+    "flags": {
+     "mighty": false,
+     "bChain": false,
+     "same": false,
+     "firstB": 0.5
+    },
+    "atk": 8544,
+    "autoAtk": 8544,
+    "oc": 5,
+    "classAtk": 0.9,
+    "aff": 1,
+    "autoAff": 1,
+    "attr": 1,
+    "lv": 80,
+    "Tbase": {
+     "atk": 0.4,
+     "def": 0,
+     "card": [
+      0,
+      0.2,
+      0.2,
+      0,
+      0
+     ],
+     "catk": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "cnp": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "np": 0,
+     "pow": 0,
+     "crit": 0.6,
+     "critc": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "flat": 0,
+     "boost": 0,
+     "oc": 0,
+     "spd": 0,
+     "spdef": 0
+    },
+    "Tnp": {
+     "atk": 0.4,
+     "def": 0,
+     "card": [
+      0,
+      0.2,
+      0.7,
+      0,
+      0
+     ],
+     "catk": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "cnp": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "np": 0,
+     "pow": 0,
+     "crit": 0.8999999999999999,
+     "critc": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "flat": 0,
+     "boost": 0,
+     "oc": 0,
+     "spd": 0,
+     "spdef": 0
+    },
+    "items": [
+     {
+      "key": "s0.0.0.0",
+      "grp": "s0.0",
+      "val": 200,
+      "used": true,
+      "applicable": true,
+      "enabled": true,
+      "on": true
+     },
+     {
+      "key": "s0.0.0.1",
+      "grp": "s0.0",
+      "val": 200,
+      "used": true,
+      "applicable": true,
+      "enabled": true,
+      "on": true
+     },
+     {
+      "key": "s0.1.0.0",
+      "grp": "s0.1",
+      "val": 500,
+      "used": true,
+      "applicable": true,
+      "enabled": true,
+      "on": true
+     },
+     {
+      "key": "s0.2.0.0",
+      "grp": "s0.2",
+      "val": 300,
+      "used": true,
+      "applicable": true,
+      "enabled": true,
+      "on": true
+     },
+     {
+      "key": "m1.1.0",
+      "grp": "m.1",
+      "val": 500,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "p506100.0",
+      "grp": "p",
+      "val": 100,
+      "used": true,
+      "applicable": true,
+      "enabled": true,
+      "on": true
+     },
+     {
+      "key": "p506100.1",
+      "grp": "p",
+      "val": 100,
+      "used": true,
+      "applicable": true,
+      "enabled": true,
+      "on": true
+     },
+     {
+      "key": "a506100.0",
+      "grp": "a",
+      "val": 500,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "a506100.1",
+      "grp": "a",
+      "val": 300,
+      "used": false,
+      "applicable": true,
+      "enabled": false,
+      "on": false
+     },
+     {
+      "key": "a506100.2",
+      "grp": "a",
+      "val": 300,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "cs.0",
+      "grp": "cs",
+      "val": 500,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "cs.1",
+      "grp": "cs",
+      "val": 200,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "cs.2",
+      "grp": "cs",
+      "val": 200,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "cs.3",
+      "grp": "cs",
+      "val": 200,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "cs.4",
+      "grp": "cs",
+      "val": 100,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "cs.5",
+      "grp": "cs",
+      "val": 400,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "cs.6",
+      "grp": "cs",
+      "val": 200,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "cs.7",
+      "grp": "cs",
+      "val": 600,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "cs.8",
+      "grp": "cs",
+      "val": 100,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "gs.0",
+      "grp": "gs",
+      "val": 500,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "gs.1",
+      "grp": "gs",
+      "val": 500,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "gs.2",
+      "grp": "gs",
+      "val": 500,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "gs.3",
+      "grp": "gs",
+      "val": 2000,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "n506100.0.0",
+      "grp": "npPre",
+      "val": 500,
+      "used": true,
+      "applicable": true,
+      "enabled": true,
+      "on": true
+     },
+     {
+      "key": "n506100.0.1",
+      "grp": "npPre",
+      "val": 200,
+      "used": true,
+      "applicable": true,
+      "enabled": false,
+      "on": false
+     },
+     {
+      "key": "n506100.0.2",
+      "grp": "npPre",
+      "val": 200,
+      "used": true,
+      "applicable": true,
+      "enabled": false,
+      "on": false
+     },
+     {
+      "key": "n506100.0.3",
+      "grp": "npPre",
+      "val": 200,
+      "used": true,
+      "applicable": true,
+      "enabled": false,
+      "on": false
+     },
+     {
+      "key": "n506100.0.4",
+      "grp": "npPre",
+      "val": 300,
+      "used": true,
+      "applicable": true,
+      "enabled": true,
+      "on": true
+     }
+    ]
+   }
+  },
+  {
+   "i": 94,
+   "label": "489 宝具 Lv4 の 3 種類の特攻",
+   "S": {
+    "slots": [
+     {
+      "id": 506100,
+      "ver": [
+       0,
+       0,
+       0
+      ],
+      "used": [
+       false,
+       false,
+       false
+      ],
+      "lv": [
+       10,
+       10,
+       10
+      ]
+     },
+     {
+      "id": null,
+      "ver": [
+       0,
+       0,
+       0
+      ],
+      "used": [
+       false,
+       false,
+       false
+      ],
+      "lv": [
+       10,
+       10,
+       10
+      ]
+     },
+     {
+      "id": null,
+      "ver": [
+       0,
+       0,
+       0
+      ],
+      "used": [
+       false,
+       false,
+       false
+      ],
+      "lv": [
+       10,
+       10,
+       10
+      ]
+     }
+    ],
+    "atkSlot": 0,
+    "att": {
+     "lv": 80,
+     "fou": 0,
+     "ce": 0,
+     "npv": 0,
+     "nplv": 4,
+     "oc": 1,
+     "append": false,
+     "cs": false,
+     "gs": false,
+     "hp": 100,
+     "se": null,
+     "seN": 0,
+     "atkOv": 0
+    },
+    "mc": {
+     "id": 1,
+     "lv": 10,
+     "used": [
+      false,
+      false,
+      false
+     ]
+    },
+    "enemy": {
+     "cls": 2,
+     "attr": 0,
+     "aff": "auto",
+     "spdef": 0,
+     "hp": 35000,
+     "n": 1
+    },
+    "extra": {
+     "ev": 0,
+     "atk": 0,
+     "def": 0,
+     "b": 0,
+     "a": 0,
+     "q": 0,
+     "np": 0,
+     "pow": 0,
+     "crit": 0,
+     "flat": 0,
+     "spd": 0
+    },
+    "ov": {
+     "n506100.0.1": true,
+     "n506100.0.2": true,
+     "n506100.0.3": true
+    },
+    "chain": {
+     "cards": [
+      "NP",
+      "A",
+      "B"
+     ],
+     "crit": [
+      false,
+      false,
+      false
+     ],
+     "ex": true
+    }
+   },
+   "out": {
+    "kill": {
+     "np": null,
+     "chain": 0
+    },
+    "npMulti": null,
+    "np": null,
+    "rows": [
+     {
+      "label": "宝具(攻撃なし)",
+      "card": 2,
+      "crit": null,
+      "b": null,
+      "flat": null,
+      "min": 0,
+      "avg": 0,
+      "max": 0
+     },
+     {
+      "label": "2枚目",
+      "card": 1,
+      "crit": false,
+      "b": 6164.801533440001,
+      "flat": 0,
+      "min": 5548,
+      "avg": 6164,
+      "max": 6775
+     },
+     {
+      "label": "3枚目",
+      "card": 2,
+      "crit": false,
+      "b": 11713.122913535999,
+      "flat": 0,
+      "min": 10541,
+      "avg": 11713,
+      "max": 12872
+     },
+     {
+      "label": "Extra",
+      "card": 4,
+      "crit": null,
+      "b": 10879.061529600001,
+      "flat": 0,
+      "min": 9791,
+      "avg": 10879,
+      "max": 11956
+     }
+    ],
+    "total": {
+     "min": 25880,
+     "avg": 28756,
+     "max": 31603
+    },
+    "flags": {
+     "mighty": false,
+     "bChain": false,
+     "same": false,
+     "firstB": 0.5
+    },
+    "atk": 8544,
+    "autoAtk": 8544,
+    "oc": 1,
+    "classAtk": 0.9,
+    "aff": 1,
+    "autoAff": 1,
+    "attr": 1,
+    "lv": 80,
+    "Tbase": {
+     "atk": 0.1,
+     "def": 0,
+     "card": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "catk": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "cnp": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "np": 0,
+     "pow": 0,
+     "crit": 0.1,
+     "critc": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "flat": 0,
+     "boost": 0,
+     "oc": 0,
+     "spd": 0,
+     "spdef": 0
+    },
+    "Tnp": {
+     "atk": 0.1,
+     "def": 0,
+     "card": [
+      0,
+      0,
+      0.3,
+      0,
+      0
+     ],
+     "catk": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "cnp": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "np": 0,
+     "pow": 0.8639999999999999,
+     "crit": 0.4,
+     "critc": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "flat": 0,
+     "boost": 0,
+     "oc": 0,
+     "spd": 0,
+     "spdef": 0
+    },
+    "items": [
+     {
+      "key": "s0.0.0.0",
+      "grp": "s0.0",
+      "val": 200,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "s0.0.0.1",
+      "grp": "s0.0",
+      "val": 200,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "s0.1.0.0",
+      "grp": "s0.1",
+      "val": 500,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "s0.2.0.0",
+      "grp": "s0.2",
+      "val": 300,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "m1.1.0",
+      "grp": "m.1",
+      "val": 500,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "p506100.0",
+      "grp": "p",
+      "val": 100,
+      "used": true,
+      "applicable": true,
+      "enabled": true,
+      "on": true
+     },
+     {
+      "key": "p506100.1",
+      "grp": "p",
+      "val": 100,
+      "used": true,
+      "applicable": true,
+      "enabled": true,
+      "on": true
+     },
+     {
+      "key": "a506100.0",
+      "grp": "a",
+      "val": 500,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "a506100.1",
+      "grp": "a",
+      "val": 300,
+      "used": false,
+      "applicable": true,
+      "enabled": false,
+      "on": false
+     },
+     {
+      "key": "a506100.2",
+      "grp": "a",
+      "val": 300,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "cs.0",
+      "grp": "cs",
+      "val": 500,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "cs.1",
+      "grp": "cs",
+      "val": 200,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "cs.2",
+      "grp": "cs",
+      "val": 200,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "cs.3",
+      "grp": "cs",
+      "val": 200,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "cs.4",
+      "grp": "cs",
+      "val": 100,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "cs.5",
+      "grp": "cs",
+      "val": 400,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "cs.6",
+      "grp": "cs",
+      "val": 200,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "cs.7",
+      "grp": "cs",
+      "val": 600,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "cs.8",
+      "grp": "cs",
+      "val": 100,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "gs.0",
+      "grp": "gs",
+      "val": 500,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "gs.1",
+      "grp": "gs",
+      "val": 500,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "gs.2",
+      "grp": "gs",
+      "val": 500,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "gs.3",
+      "grp": "gs",
+      "val": 2000,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "n506100.0.0",
+      "grp": "npPre",
+      "val": 300,
+      "used": true,
+      "applicable": true,
+      "enabled": true,
+      "on": true
+     },
+     {
+      "key": "n506100.0.1",
+      "grp": "npPre",
+      "val": 288,
+      "used": true,
+      "applicable": true,
+      "enabled": true,
+      "on": true
+     },
+     {
+      "key": "n506100.0.2",
+      "grp": "npPre",
+      "val": 288,
+      "used": true,
+      "applicable": true,
+      "enabled": true,
+      "on": true
+     },
+     {
+      "key": "n506100.0.3",
+      "grp": "npPre",
+      "val": 288,
+      "used": true,
+      "applicable": true,
+      "enabled": true,
+      "on": true
+     },
+     {
+      "key": "n506100.0.4",
+      "grp": "npPre",
+      "val": 300,
+      "used": true,
+      "applicable": true,
+      "enabled": true,
+      "on": true
+     }
+    ]
+   }
+  },
+  {
+   "i": 95,
+   "label": "488 に 489 の全体 Arts 支援",
+   "S": {
+    "slots": [
+     {
+      "id": 306500,
+      "ver": [
+       0,
+       0,
+       0
+      ],
+      "used": [
+       false,
+       false,
+       false
+      ],
+      "lv": [
+       10,
+       10,
+       10
+      ]
+     },
+     {
+      "id": 506100,
+      "ver": [
+       0,
+       0,
+       0
+      ],
+      "used": [
+       true,
+       false,
+       false
+      ],
+      "lv": [
+       10,
+       10,
+       10
+      ]
+     },
+     {
+      "id": null,
+      "ver": [
+       0,
+       0,
+       0
+      ],
+      "used": [
+       false,
+       false,
+       false
+      ],
+      "lv": [
+       10,
+       10,
+       10
+      ]
+     }
+    ],
+    "atkSlot": 0,
+    "att": {
+     "lv": 90,
+     "fou": 0,
+     "ce": 0,
+     "npv": 0,
+     "nplv": 1,
+     "oc": 1,
+     "append": false,
+     "cs": false,
+     "gs": false,
+     "hp": 100,
+     "se": null,
+     "seN": 0,
+     "atkOv": 0
+    },
+    "mc": {
+     "id": 1,
+     "lv": 10,
+     "used": [
+      false,
+      false,
+      false
+     ]
+    },
+    "enemy": {
+     "cls": 2,
+     "attr": 0,
+     "aff": "auto",
+     "spdef": 0,
+     "hp": 35000,
+     "n": 1
+    },
+    "extra": {
+     "ev": 0,
+     "atk": 0,
+     "def": 0,
+     "b": 0,
+     "a": 0,
+     "q": 0,
+     "np": 0,
+     "pow": 0,
+     "crit": 0,
+     "flat": 0,
+     "spd": 0
+    },
+    "ov": {},
+    "chain": {
+     "cards": [
+      "NP",
+      "A",
+      "B"
+     ],
+     "crit": [
+      false,
+      false,
+      false
+     ],
+     "ex": true
+    }
+   },
+   "out": {
+    "kill": {
+     "np": 0.135,
+     "chain": 1
+    },
+    "npMulti": null,
+    "np": {
+     "min": 29358,
+     "avg": 32620,
+     "max": 35850,
+     "base": 32620.974750000005,
+     "card": 1,
+     "oc": 1,
+     "parts": [
+      {
+       "mult": 4.5,
+       "se": 1,
+       "seKind": "toggle",
+       "seAuto": false,
+       "max": 0,
+       "npMod": 0
+      }
+     ]
+    },
+    "rows": [
+     {
+      "label": "宝具",
+      "card": 1,
+      "crit": null,
+      "b": 32620.974750000005,
+      "flat": 0,
+      "min": 29358,
+      "avg": 32620,
+      "max": 35850
+     },
+     {
+      "label": "2枚目",
+      "card": 1,
+      "crit": false,
+      "b": 8698.9266,
+      "flat": 0,
+      "min": 7829,
+      "avg": 8698,
+      "max": 9560
+     },
+     {
+      "label": "3枚目",
+      "card": 2,
+      "crit": false,
+      "b": 14052.1122,
+      "flat": 0,
+      "min": 12646,
+      "avg": 14052,
+      "max": 15443
+     },
+     {
+      "label": "Extra",
+      "card": 4,
+      "crit": null,
+      "b": 11152.470000000001,
+      "flat": 0,
+      "min": 10037,
+      "avg": 11152,
+      "max": 12256
+     }
+    ],
+    "total": {
+     "min": 59870,
+     "avg": 66522,
+     "max": 73109
+    },
+    "flags": {
+     "mighty": false,
+     "bChain": false,
+     "same": false,
+     "firstB": 0
+    },
+    "atk": 11545,
+    "autoAtk": 11545,
+    "oc": 1,
+    "classAtk": 1.05,
+    "aff": 2,
+    "autoAff": 2,
+    "attr": 1,
+    "lv": 90,
+    "Tbase": {
+     "atk": 0,
+     "def": 0,
+     "card": [
+      0,
+      0.2,
+      0.2,
+      0,
+      0
+     ],
+     "catk": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "cnp": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "np": 0,
+     "pow": 0,
+     "crit": 0.1,
+     "critc": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "flat": 0,
+     "boost": 0,
+     "oc": 0,
+     "spd": 0,
+     "spdef": 0
+    },
+    "Tnp": {
+     "atk": 0,
+     "def": 0,
+     "card": [
+      0,
+      0.30000000000000004,
+      0.2,
+      0,
+      0
+     ],
+     "catk": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "cnp": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "np": 0,
+     "pow": 0,
+     "crit": 0.1,
+     "critc": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "flat": 0,
+     "boost": 0,
+     "oc": 0,
+     "spd": 0,
+     "spdef": 0
+    },
+    "items": [
+     {
+      "key": "s0.0.0.0",
+      "grp": "s0.0",
+      "val": 200,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "s0.0.0.1",
+      "grp": "s0.0",
+      "val": 200,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "s0.1.0.0",
+      "grp": "s0.1",
+      "val": 300,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "s0.1.0.1",
+      "grp": "s0.1",
+      "val": 300,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "s0.2.0.0",
+      "grp": "s0.2",
+      "val": 1,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "s1.0.0.0",
+      "grp": "s1.0",
+      "val": 200,
+      "used": true,
+      "applicable": true,
+      "enabled": true,
+      "on": true
+     },
+     {
+      "key": "s1.0.0.1",
+      "grp": "s1.0",
+      "val": 200,
+      "used": true,
+      "applicable": true,
+      "enabled": true,
+      "on": true
+     },
+     {
+      "key": "s1.1.0.0",
+      "grp": "s1.1",
+      "val": 500,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "s1.2.0.0",
+      "grp": "s1.2",
+      "val": 300,
+      "used": false,
+      "applicable": false,
+      "enabled": false,
+      "on": false
+     },
+     {
+      "key": "m1.1.0",
+      "grp": "m.1",
+      "val": 500,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "p306500.0",
+      "grp": "p",
+      "val": 100,
+      "used": true,
+      "applicable": true,
+      "enabled": true,
+      "on": true
+     },
+     {
+      "key": "a306500.0",
+      "grp": "a",
+      "val": 500,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "a306500.1",
+      "grp": "a",
+      "val": 300,
+      "used": false,
+      "applicable": true,
+      "enabled": false,
+      "on": false
+     },
+     {
+      "key": "a306500.2",
+      "grp": "a",
+      "val": 300,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "cs.0",
+      "grp": "cs",
+      "val": 500,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "cs.1",
+      "grp": "cs",
+      "val": 200,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "cs.2",
+      "grp": "cs",
+      "val": 200,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "cs.3",
+      "grp": "cs",
+      "val": 200,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "cs.4",
+      "grp": "cs",
+      "val": 100,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "cs.5",
+      "grp": "cs",
+      "val": 400,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "cs.6",
+      "grp": "cs",
+      "val": 200,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "cs.7",
+      "grp": "cs",
+      "val": 600,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "cs.8",
+      "grp": "cs",
+      "val": 100,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "gs.0",
+      "grp": "gs",
+      "val": 500,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "gs.1",
+      "grp": "gs",
+      "val": 500,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "gs.2",
+      "grp": "gs",
+      "val": 500,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "gs.3",
+      "grp": "gs",
+      "val": 2000,
+      "used": false,
+      "applicable": true,
+      "enabled": true,
+      "on": false
+     },
+     {
+      "key": "n306500.0.0",
+      "grp": "npPre",
+      "val": 100,
+      "used": true,
+      "applicable": true,
+      "enabled": true,
+      "on": true
+     },
+     {
+      "key": "n306500.0.2",
+      "grp": "npPost",
+      "val": 500,
+      "used": true,
+      "applicable": true,
+      "enabled": false,
+      "on": false
      }
     ]
    }

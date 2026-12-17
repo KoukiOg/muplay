@@ -54,6 +54,18 @@ muplay preview --config .\farm.toml --force
 enabled = false
 ```
 
+### 追加したサンタ2騎で試す
+
+[ジャンヌ・ダルク・オルタ・サンタの設定例](https://github.com/KoukiOg/muplay/blob/v0.1.1/examples/fgo_santa.toml) を保存し、同じフォルダで実行します。
+
+```powershell
+muplay preview --config .\fgo_santa.toml --force
+```
+
+Lv.90、宝具 Lv.1、スキル未使用で人属性のアーチャーに対する宝具最低は 24,842 です。混沌特攻を適用する場合は `[formation.attack]` の `se = false` を `se = true` に変えると 37,263 になります。混沌・秩序・善・サンタといった特性は敵のクラスと天地人から自動判定できません。
+
+天草四郎〔サンタ〕を試すには `slots = ["天草四郎〔サンタ〕"]` と `lv = 80` に変更します。支援宝具のため宝具最低は `-` で、続く通常攻撃の値は全体最低に含まれます。計算対象は攻撃枠の宝具とクラススキルです。別枠の天草のクラススキルをサンタの攻撃役に適用する場合は、`[formation.extra]` に `atk = 10` と `crit = 10` を各1行ずつ設定します。天草自身が攻撃枠なら加算済みです。
+
 ## 3. 端末を確認してから画像を探す
 
 複数の端末がある場合は、`muplay doctor` などで対象を確認して `serial` を明示してください。下のポートは例です。自動選択では起動中の MuMu を優先し、候補が複数なら停止します。
@@ -112,6 +124,6 @@ python -m mypy
 
 本ソフトウェアは非公式の個人プロジェクトです。端末の操作は自分が許可を得た環境で、利用するサービスの規約に従ってください。
 
-作者によるコードは [MIT License](https://github.com/KoukiOg/muplay/blob/main/LICENSE) です。計算用テーブルは [Chaldea](https://docs.chaldea.center/guide/) と [Atlas Academy](https://api.atlasacademy.io/) の JP データから生成した 2026-11-16 時点の情報です。475 騎、魔術礼装 28 種、クラス相性・天地人相性・成長曲線などを収録しています。敵は設定ファイルで指定します。
+作者によるコードは [MIT License](https://github.com/KoukiOg/muplay/blob/main/LICENSE) です。計算用テーブルは [Chaldea](https://docs.chaldea.center/guide/) と [Atlas Academy](https://api.atlasacademy.io/) の日本版データを使用しています。2026年11月16日時点の475騎に、同年12月17日の [No.488](https://api.atlasacademy.io/nice/JP/servant/488) と [No.489](https://api.atlasacademy.io/nice/JP/servant/489) を追加しました。計477騎、魔術礼装 28 種、クラス相性・天地人相性・成長曲線などを収録しています。敵は設定ファイルで指定します。
 
 Fate/Grand Order に関する名称や第三者の素材の権利は、TYPE-MOON / FGO PROJECT ほか各権利者に帰属します。[公式の利用規約](https://www.fate-go.jp/info/userpolicy/index.html) も確認してください。

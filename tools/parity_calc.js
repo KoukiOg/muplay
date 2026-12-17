@@ -119,7 +119,8 @@ function randSlot(rng, id) {
 
 function buildCase(idx, rng, forcedAttacker, forcedNull) {
   const S = fresh();
-  const pool = D.svt.filter((s) => D.cur[s.g]);
+  // 0.1.0 の固定シードに使った母集団を保つ。
+  const pool = D.svt.filter((s) => s.no <= 487 && D.cur[s.g]);
   const atkId = forcedAttacker != null ? forcedAttacker : rng.pick(pool).i;
   const mates0 = [];
   if (rng.chance(0.4)) {
@@ -403,6 +404,53 @@ checkCase(78, 'two boosts', (S) => {
   S.slots[0] = JSON.parse(JSON.stringify(S.slots[1]));
   S.slots[0].lv[2] = 1;
 }, (R) => R.items.filter((i) => i.on && i.e.k === 'boost').length === 2 && R.Tbase.boost === 1);
+
+// 新規実装分は分岐を明示し、元の HTML から期待値を生成する。
+function santaCase(id, label, setup, predicate) {
+  const S = fresh();
+  S.slots.forEach((slot, i) => {
+    slot.id = i === 0 ? id : null;
+    slot.ver = [0, 0, 0];
+  });
+  S.atkSlot = 0;
+  Object.assign(S.att, { lv: byId[id].lm, fou: 0, cs: false });
+  Object.assign(S.enemy, { cls: 2, attr: 0, hp: 35000 });
+  S.chain.cards = ['NP', 'A', 'B'];
+  setup(S);
+  const R = FGOCalc.compute(D, S, byId);
+  if (!R || !predicate(R)) throw new Error('想定した分岐に到達できません: ' + label);
+  cases.push({ i: cases.length, label, S, out: payload(R) });
+}
+for (const se of [false, true]) {
+  santaCase(306500, '488 混沌特攻 ' + se, (S) => {
+    S.att.se = se;
+    S.enemy.n = 3;
+  }, (R) => R.np.parts[0].se === (se ? 1.5 : 1) && R.npMulti.min === 3 * R.np.min);
+}
+santaCase(306500, '488 全スキルと OC 加算', (S) => {
+  S.slots[0].used = [true, true, true];
+}, (R) => R.oc === 2 && R.items.some((i) => i.grp === 'npPre' && i.val === 150));
+santaCase(306500, '488 OC 上限とアペンド', (S) => {
+  Object.assign(S.att, { oc: 5, nplv: 5, append: true });
+  S.enemy.cls = 11;
+  S.slots[0].used[2] = true;
+}, (R) => R.oc === 5 && R.np.parts[0].mult === 7.5 && R.items.some((i) => i.key === 'a306500.1' && i.on));
+for (const oc of [1, 5]) {
+  santaCase(506100, '489 非攻撃宝具と追撃 OC' + oc, (S) => {
+    S.att.oc = oc;
+    S.chain.crit[2] = true;
+    S.slots[0].used = [true, true, true];
+  }, (R) => !R.np && R.rows[0].min === 0 && R.rows[2].min > 0 &&
+    R.items.some((i) => i.key === 'n506100.0.0' && i.val === (oc === 1 ? 300 : 500)));
+}
+santaCase(506100, '489 宝具 Lv4 の 3 種類の特攻', (S) => {
+  S.att.nplv = 4;
+  S.ov = { 'n506100.0.1': true, 'n506100.0.2': true, 'n506100.0.3': true };
+}, (R) => R.items.filter((i) => i.on && i.e.k === 'pow' && i.val === 288).length === 3);
+santaCase(306500, '488 に 489 の全体 Arts 支援', (S) => {
+  S.slots[1].id = 506100;
+  S.slots[1].used[0] = true;
+}, (R) => R.Tbase.card[1] === 0.2 && R.Tbase.card[2] === 0.2);
 
 const result = JSON.stringify({ n: cases.length, cases }, (key, value) => {
   if (typeof value === 'number' && !Number.isFinite(value)) throw new Error('Non-finite: ' + key);
