@@ -11,7 +11,7 @@ opencv が無い環境でも ``import muplay`` は成功し、認識関数を呼
 from __future__ import annotations
 
 import time
-from collections.abc import Callable
+from collections.abc import Callable, Sequence
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
@@ -24,6 +24,7 @@ __all__ = [
     "fill_ratio",
     "hsv_class",
     "imread_u",
+    "imwrite_u",
     "match_multi",
     "match_template",
     "pixel",
@@ -109,6 +110,32 @@ def imread_u(path: str | Path, *, flags: int | None = None) -> Any:
     if img is None:
         raise ValueError(f"画像がデコードできません: {path}")
     return img
+
+
+def imwrite_u(
+    path: str | Path,
+    image: Any,
+    *,
+    params: Sequence[int] | None = None,
+) -> Path:
+    """日本語パスでも書ける ``cv2.imwrite``。
+
+    親ディレクトリが存在しない場合は自動で作成し、``cv2.imencode`` 経由で書き込む。
+    """
+    cv2 = _cv2()
+    if image is None or getattr(image, "size", 0) == 0:
+        raise TemplateError("保存する画像が空です")
+    target = Path(path)
+    ext = target.suffix.lower()
+    if ext not in IMAGE_SUFFIXES:
+        raise TemplateError(f"未対応の画像拡張子です: {ext or '(なし)'}（使用可能: {', '.join(IMAGE_SUFFIXES)}）")
+    encode_args = [int(p) for p in params] if params is not None else []
+    ok, buf = cv2.imencode(ext, image, encode_args)
+    if not ok:
+        raise ValueError(f"画像をエンコードできません: {target}")
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_bytes(buf.tobytes())
+    return target
 
 
 def imdecode(buf: bytes, *, flags: int | None = None) -> Any:
@@ -223,6 +250,25 @@ def _best_score(scores: Any) -> tuple[float, int, int]:
     return float(flat[i]), i % width, i // width
 
 
+def _passes_brightness(
+    subject: Any,
+    template: Any,
+    x: int,
+    y: int,
+    w: int,
+    h: int,
+    min_brightness_ratio: float | None,
+) -> bool:
+    """ダイアログ背後の暗転ボタンを除外するため、一致領域とテンプレートの平均輝度比を確認する。"""
+    if min_brightness_ratio is None:
+        return True
+    tpl_mean = float(template.mean())
+    if tpl_mean <= 0.0:
+        return True
+    patch = subject[y : y + h, x : x + w]
+    return float(patch.mean()) >= float(min_brightness_ratio) * tpl_mean
+
+
 def match_template(
     image: Any,
     template: Any,
@@ -232,6 +278,7 @@ def match_template(
     method: str = "TM_CCOEFF_NORMED",
     mask: Any | None = None,
     scales: tuple[float, ...] = (1.0,),
+    min_brightness_ratio: float | None = None,
 ) -> MatchResult:
     """最高得点の 1 件を返す（旧 ``getCenterPos`` の「閾値超え先頭画素」による誤タップを修正）。
 
@@ -239,6 +286,8 @@ def match_template(
     （閾値調整のとき、どれだけ近かったかを見られるように）。
     - ``scales`` を渡すとテンプレートを中心に縮小拡大して最良を選ぶ（解像度差対策）。
     - ``mask`` はテンプレートの alpha を自動で使う。メソッドは TM_SQDIFF_NORMED に寄る。
+    - ``min_brightness_ratio`` を指定すると、一致領域の平均輝度がテンプレート平均輝度の
+      指定倍率未満（暗転ダイアログ背後など）の候補を ``found=False`` として除外する。
     """
     cv2 = _cv2()
 
@@ -249,7 +298,7 @@ def match_template(
     subject, ox, oy = _crop(gray_image, roi)
 
     th, tw = gray_template.shape[:2]
-    best: tuple[float, int, int, int, int] | None = None
+    best: tuple[float, int, int, int, int, Any] | None = None
     for scale in scales:
         s = float(scale)
         if s <= 0:
@@ -268,15 +317,16 @@ def match_template(
         scores = _score_map(subject, tpl, method, msk)
         score, x, y = _best_score(scores)
         if best is None or score > best[0]:
-            best = (score, x, y, tpl.shape[1], tpl.shape[0])
+            best = (score, x, y, tpl.shape[1], tpl.shape[0], tpl)
     if best is None:
         raise TemplateTooLargeError(
             f"テンプレートが画像（または ROI）より大きいです: テンプレート {tw}x{th} 対象 "
             f"{subject.shape[1]}x{subject.shape[0]}"
         )
-    score, x, y, w, h = best
+    score, x, y, w, h, best_tpl = best
+    bright = _passes_brightness(subject, best_tpl, int(x), int(y), int(w), int(h), min_brightness_ratio)
     return MatchResult(
-        found=bool(score >= threshold),
+        found=bool(score >= threshold and bright),
         x=int(x + ox),
         y=int(y + oy),
         score=float(score),
@@ -322,6 +372,7 @@ def match_multi(
     method: str = "TM_CCOEFF_NORMED",
     mask: Any | None = None,
     overlap: float = 0.3,
+    min_brightness_ratio: float | None = None,
 ) -> tuple[MatchResult, ...]:
     """閾値超えを全件、得点順 + Non-Maximum Suppression で重複排除して返す。
 
@@ -349,6 +400,8 @@ def match_multi(
     for i in order:
         i = int(i)
         x, y = i % width, i // width
+        if not _passes_brightness(subject, gray_template, x, y, tw, th, min_brightness_ratio):
+            continue
         box = (x, y, tw, th)
         if _suppressed(box, boxes, min_distance=min_distance, overlap=overlap):
             continue

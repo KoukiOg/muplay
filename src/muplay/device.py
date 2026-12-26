@@ -218,7 +218,6 @@ class Device:
             raise ScreenUnreadableError(f"画面が単色です（各色の最大標準偏差 {std:.2f}）。スクショ設定を確認してください")
 
     def _save(self, image: Any, path: Path, *, timestamp: bool) -> None:
-        cv2 = vision._cv2()
         if path.is_dir() or path.suffix == "":
             path.mkdir(parents=True, exist_ok=True)
             stamp = datetime.now().strftime("%Y%m%d-%H%M%S") if timestamp else "screen"
@@ -229,11 +228,10 @@ class Device:
                 target = path.with_stem(f"{path.stem}-{stamp}")
             else:
                 target = path
-            target.parent.mkdir(parents=True, exist_ok=True)
-        ok, buf = cv2.imencode(".png", image)
-        if not ok:
-            raise ScreenUnreadableError(f"PNG に変換できません: {target}")
-        buf.tofile(str(target))
+        try:
+            vision.imwrite_u(target, image)
+        except ValueError as exc:
+            raise ScreenUnreadableError(f"PNG に変換できません: {target}") from exc
         log.debug("保存: %s", target)
 
     # ------------------------------------------------------------- 認識
@@ -248,10 +246,18 @@ class Device:
         roi: tuple[int, int, int, int] | None = None,
         threshold: float | None = None,
         method: str = "TM_CCOEFF_NORMED",
+        min_brightness_ratio: float | None = None,
     ) -> MatchResult:
         """現在の画面でテンプレートを探す。見つからなくても ``found=False`` を返す。"""
         image = self.screenshot()
-        return self.match_on(image, template, roi=roi, threshold=threshold, method=method)
+        return self.match_on(
+            image,
+            template,
+            roi=roi,
+            threshold=threshold,
+            method=method,
+            min_brightness_ratio=min_brightness_ratio,
+        )
 
     def match_on(
         self,
@@ -261,11 +267,19 @@ class Device:
         roi: tuple[int, int, int, int] | None = None,
         threshold: float | None = None,
         method: str = "TM_CCOEFF_NORMED",
+        min_brightness_ratio: float | None = None,
     ) -> MatchResult:
         """既にある画像に対して認識する（1 枚のスクショを何度も使うときに便利）。"""
         tpl = self.template(template)
         th = self.threshold if threshold is None else float(threshold)
-        result = vision.match_template(image, tpl, threshold=th, roi=roi, method=method)
+        result = vision.match_template(
+            image,
+            tpl,
+            threshold=th,
+            roi=roi,
+            method=method,
+            min_brightness_ratio=min_brightness_ratio,
+        )
         if result.found:
             log.debug("一致 %s (%d,%d) score=%.3f", template, result.x, result.y, result.score)
         else:
@@ -280,12 +294,21 @@ class Device:
         threshold: float | None = None,
         min_distance: int = 1,
         max_count: int | None = None,
+        min_brightness_ratio: float | None = None,
     ) -> tuple[MatchResult, ...]:
         """現在の画面で閾値超えを全件（NMS 済み）返す。"""
         image = self.screenshot()
         tpl = self.template(template)
         th = self.threshold if threshold is None else float(threshold)
-        return vision.match_multi(image, tpl, threshold=th, roi=roi, min_distance=min_distance, max_count=max_count)
+        return vision.match_multi(
+            image,
+            tpl,
+            threshold=th,
+            roi=roi,
+            min_distance=min_distance,
+            max_count=max_count,
+            min_brightness_ratio=min_brightness_ratio,
+        )
 
     def check_templates(self, directory: str | Path) -> list[Path]:
         """全テンプレートの存在＋cv2 可読チェック（``preflight``）。空リストなら OK。"""
@@ -316,9 +339,15 @@ class Device:
         threshold: float | None = None,
         roi: tuple[int, int, int, int] | None = None,
         safe: bool | None = None,
+        min_brightness_ratio: float | None = None,
     ) -> bool:
         """テンプレートを見つけてその中心をタップする。見つからなければ False（例外にしない）。"""
-        result = self.match(template, roi=roi, threshold=threshold)
+        result = self.match(
+            template,
+            roi=roi,
+            threshold=threshold,
+            min_brightness_ratio=min_brightness_ratio,
+        )
         if not result.found:
             log.warning("テンプレートが見つかりません: %s (score=%.3f)", template, result.score)
             return False
@@ -337,6 +366,7 @@ class Device:
         threshold: float | None = None,
         roi: tuple[int, int, int, int] | None = None,
         dump_dir: str | Path | None = None,
+        min_brightness_ratio: float | None = None,
     ) -> MatchResult:
         """出現（``gone=False``）/消失（``gone=True``）まで待つ。``interval`` は撮影間隔。
 
@@ -347,7 +377,12 @@ class Device:
         last = MatchResult(found=False)
         next_log = time.monotonic() + 10.0
         while time.monotonic() < deadline:
-            result = self.match(template, threshold=threshold, roi=roi)
+            result = self.match(
+                template,
+                threshold=threshold,
+                roi=roi,
+                min_brightness_ratio=min_brightness_ratio,
+            )
             last = result
             if result.found != gone:
                 return result
@@ -443,6 +478,13 @@ class Device:
         """最前面にある ``package/activity`` を返す（アプリ落ち・画面遷移の検知）。"""
         adb = self.ensure_connected()
         return adb.current_activity()
+
+    def require_app(self, package: str, *, message: str | None = None) -> str:
+        """最前面のアプリが ``package`` と一致することを確認し、違えば ``MuplayError``。"""
+        current = self.app_current()
+        if current.partition("/")[0] != package:
+            raise MuplayError(message or f"対象アプリ ({package}) が最前面にありません（現在: {current or '不明'}）")
+        return current
 
     # ------------------------------------------------------------- ループ
     def run(self, steps: Sequence[Callable[[Device], Any]], *, rounds: int = 1, stop_on_fail: bool | None = None) -> StepReport:

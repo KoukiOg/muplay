@@ -7,7 +7,7 @@ from __future__ import annotations
 
 from typing import Any
 
-__version__ = "0.1.1"
+__version__ = "0.2.0"
 
 __all__ = [
     "AdbError",
@@ -18,6 +18,7 @@ __all__ = [
     "Device",
     "DeviceConfig",
     "DeviceNotFoundError",
+    "DiscordConfig",
     "EmulatorTarget",
     "EnemyConfig",
     "MatchResult",
@@ -31,16 +32,21 @@ __all__ = [
     "default_target",
     "fgo",
     "find_adb",
+    "imwrite_u",
     "load_config",
+    "load_discord_config",
     "mumu_targets",
+    "send_discord",
     "setup_logging",
 ]
 
 _LAZY: dict[str, str] = {
     "Device": "muplay.device",
+    "DiscordConfig": "muplay.notify",
     "MatchResult": "muplay.vision",
     "default_target": "muplay.emulators",
     "find_adb": "muplay.emulators",
+    "imwrite_u": "muplay.vision",
     "mumu_targets": "muplay.emulators",
     "EmulatorTarget": "muplay.emulators",
     "Config": "muplay.config",
@@ -48,6 +54,8 @@ _LAZY: dict[str, str] = {
     "EnemyConfig": "muplay.config",
     "default_config": "muplay.config",
     "load_config": "muplay.config",
+    "load_discord_config": "muplay.notify",
+    "send_discord": "muplay.notify",
     "setup_logging": "muplay.logs",
 }
 

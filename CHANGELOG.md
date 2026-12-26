@@ -1,5 +1,12 @@
 # 更新履歴
 
+## 0.2.0
+
+- 日本語パス対応の画像保存関数 `muplay.vision.imwrite_u`（トップレベルからも参照可能）を追加し、`Device.screenshot()` の保存処理で共用するようにしました。
+- `match_template` / `match_multi` および `Device` の `match` / `match_on` / `find_all` / `touch` / `wait_img` に、暗転したダイアログ背後のボタン等を除外できる `min_brightness_ratio` オプションを追加しました。
+- 最前面のアプリパッケージを検証する `Device.require_app(package)` を追加しました。
+- 標準ライブラリのみで動作する汎用 Discord Webhook 通知モジュール `muplay.notify`（`DiscordConfig`, `load_discord_config`, `build_discord_payload`, `send_discord`）を追加しました。PNG バイト列および OpenCV 画像配列の添付に対応し、送信失敗時も例外を送出せず `False` を返します。
+
 ## 0.1.1
 
 - 2026年12月17日に日本版に登場したジャンヌ・ダルク・オルタ・サンタと天草四郎〔サンタ〕の計算データを追加しました。合計477騎です。

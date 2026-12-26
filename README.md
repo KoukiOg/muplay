@@ -105,6 +105,10 @@ with Device(serial="127.0.0.1:16448") as device:
 | 画面の静止を待つ | `device.wait_stable()` |
 | テンプレートを事前確認する | `device.check_templates("templates")` |
 | ステップを順番に実行する | `device.run([step], rounds=1)` |
+| 最前面のアプリを確認する | `device.require_app("com.example.app")` |
+| 日本語パスで画像を保存する | `muplay.imwrite_u("画像/screen.png", image)` |
+| 暗転したボタンを除外して照合する | `device.match("button.png", min_brightness_ratio=0.7)` |
+| Discord Webhook に通知する | `muplay.send_discord(webhook_url, "完了", image=image)` |
 
 各ステップは `Device` を受け取り、成功したら真を返す関数です。偽または `MuplayError` ならステップ失敗です。未検出は `found=False`、画像ファイルが存在しないときは `TemplateNotFoundError` です。相対パスは設定ファイルの親フォルダか指定した `base_dir` が基準です。
 
